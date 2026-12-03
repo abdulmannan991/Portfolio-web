@@ -2,8 +2,10 @@
 import Image from "next/image";
 import Typewriter from 'typewriter-effect';
 import Skills from "./Components/Skills";
+import Experience from "./Components/Experience";
 import Services from "./Components/Services";
 import Projects from "./Components/Projects";
+import Certifications from "./Components/Certifications";
 import Contact from "./Components/Contact";
 import Footer from "./Components/Footer";
 
@@ -144,12 +146,15 @@ export default function Home() {
 
 
 
-      <Skills/>
-      <br /><br />
-      <Services/>
-<Projects/>
-<Contact/>
-<Footer/>
+      <Skills />
+      <Experience />
+      <br />
+      <br />
+      <Services />
+      <Projects />
+      <Certifications />
+      <Contact />
+      <Footer />
       </div>
   );
 }
