@@ -35,28 +35,47 @@ export default function Home() {
 
       <div className="flex flex-col items-center p-8 w-full md:flex-row md:items-start mt-14">
         <div className="flex-1 md:mr-4">
-          <h1 id="Home" className="text-2xl md:mr-4 mb-4 md:mb-0 #Home">Hello, its</h1>
-          <span className="font-semibold w-full text-2xl hover:text-teal-300 transition-all duration-300 hover:cursor-pointer">Abdul Mannan Fazlani</span>
+          <p id="Home" className="text-sm md:text-base text-teal-300 md:mr-4 mb-2">
+            Karachi, Pakistan · Founder &amp; CEO @{" "}
+            <a
+              href="https://agenticera.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-white transition-all duration-300"
+            >
+              AgenticEra Systems
+            </a>
+          </p>
+          <h1 className="font-semibold w-full text-2xl md:text-3xl hover:text-teal-300 transition-all duration-300">
+            Hi, I&rsquo;m Mannan — Full-Stack Agentic AI Developer
+          </h1>
 
-          <div>
-            <h1 className="flex gap-2 w-full ">
-              <span className="text-white">I am a</span>
-              <span className="text-teal-300">
-                <Typewriter 
+          <div className="mt-2">
+            <h2 className="flex flex-wrap gap-2 w-full text-base md:text-lg">
+              <span className="text-white">Building</span>
+              <span className="text-teal-300 font-medium">
+                <Typewriter
                   options={{
-                    strings: ['Flutter App Developer', 'Web Developer', 'TypeScript Developer', 'C Developer', 'C++ Developer'],
+                    strings: [
+                      "Multi-Agent AI Pipelines",
+                      "ERP & POS Systems",
+                      "FBR Digital Invoicing",
+                      "Full-Stack Web & Flutter Apps",
+                    ],
                     autoStart: true,
                     loop: true,
                   }}
                 />
               </span>
-            </h1>
-            </div>
-            <h4 className="text-xs pt-4 text-teal-300 max-w-4xl md:text-sm ml-2">My short intro:</h4>
+            </h2>
+            <p className="text-sm md:text-base text-gray-300 mt-2 max-w-3xl">
+              I build production AI agents, workflow automation, and ERP/POS software that run real business operations.
+            </p>
+          </div>
+          <h4 className="text-xs pt-4 text-teal-300 max-w-4xl md:text-sm ml-2">About Me:</h4>
           <div className="text-xs max-w-4xl text-white p-2 ">
             <p className="text-sm md:text-sm lg:text-base leading-relaxed">
-              I specialize in designing and developing user-friendly, visually appealing web applications that enhance user experience. With a strong focus on intuitive interfaces and responsive designs, 
-              I aim to create solutions that not only meet the needs of users but also engage and captivate them. My expertise spans front-end and back-end development, ensuring seamless functionality and aesthetic appeal in every project I undertake.
+              I&rsquo;m Mannan, a Full-Stack Agentic AI Developer and Computer Science student at Ziauddin University in Karachi (graduating June 2027). I founded AgenticEra Systems, where my team and I build multi-agent workflows, RAG pipelines, and custom AI chatbots for businesses. Alongside running my agency, I work at Techintax building ERPNext modules, Flutter apps, POS software, and direct integrations with Pakistan&rsquo;s FBR Digital Invoicing system. I care about shipping software that handles real operational work—whether that&rsquo;s running local vision-language models for tax and invoice processing, deploying privacy-first agents with PII redaction, or competing in hackathons like NASA&rsquo;s Flame in Freefall challenge and Google Developer Groups&rsquo; AI Sekho regional finals.
             </p>
           </div>
         </div>
@@ -95,20 +114,33 @@ export default function Home() {
 
       </div>
 
-      <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 sm:ml-8  mb-6 p-4">
-  <a
+      <div className="flex flex-col sm:flex-row flex-wrap space-y-4 sm:space-y-0 sm:space-x-4 sm:ml-8 mb-6 p-4">
+        {/* TODO: Replace public/my-cv.pdf with updated resume including AgenticEra Systems and NASA FlameLedger */}
+        <a
+          href="/my-cv.pdf"
+          download="Abdul_Mannan_Fazlani_CV.pdf"
+          className="px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base text-white bg-gray-800 rounded-md transition-all duration-300 hover:bg-teal-300 hover:text-black hover:scale-105 w-44 sm:w-auto text-center"
+        >
+          Download CV
+        </a>
 
-    href="/my-cv.pdf"
-    download="YourCV.pdf"
-    className="px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base text-white bg-gray-800 rounded-md transition-all duration-300 hover:bg-teal-300 hover:scale-105 w-36 sm:w-auto text-center"
-  >
-    Download CV
-  </a>
-  
-  <button id="Contact" className="px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base text-white bg-gray-800 rounded-md transition-all duration-300 hover:bg-teal-300 hover:scale-105 w-36 sm:w-auto">
-    Contact
-  </button>
-</div>
+        <a
+          href="https://agenticera.dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base text-white bg-gray-800 border border-teal-300/40 rounded-md transition-all duration-300 hover:bg-teal-300 hover:text-black hover:scale-105 w-44 sm:w-auto text-center"
+        >
+          AgenticEra.dev
+        </a>
+
+        <a
+          href="#Projectss"
+          id="Contact"
+          className="px-4 sm:px-6 py-2 sm:py-3 text-sm sm:text-base text-white bg-gray-800 rounded-md transition-all duration-300 hover:bg-teal-300 hover:text-black hover:scale-105 w-44 sm:w-auto text-center"
+        >
+          Contact
+        </a>
+      </div>
 
 
 
