@@ -24,13 +24,8 @@ export default function Contact() {
       >
         <div className="text-center text-xs sm:text-sm text-gray-300 px-4 mt-2">
           Karachi, Pakistan ·{" "}
-          <a
-            href="mailto:mannanfazlani77@gmail.com"
-            className="text-teal-300 hover:underline underline-offset-4"
-          >
-            mannanfazlani77@gmail.com
-          </a>{" "}
-          ·{" "}
+        
+          {" "}
           <a
             href="https://agenticera.dev"
             target="_blank"

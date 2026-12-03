@@ -23,9 +23,7 @@ export default function Home() {
         window.open("mailto:mannanfazlani77@gmail.com","_blank","noopener,noreferrer");
         }
 
-        const Insta = ()=>{
-          window.open("https://www.instagram.com/abdul__.mannan?igsh=MTBtM3djaXl6enc0Mg==","_blank","noopener,noreferrer");
-          }
+        
   return (
     <div className=" "> 
 
@@ -110,9 +108,7 @@ export default function Home() {
 </button>
 
 
-<button  onClick={Insta} className="flex items-center justify-center w-12 h-12  border-2 border-teal-300 rounded-full hover:bg-teal-300 transition-all duration-300">
-  <img src="/instagram.png" alt="insta" className="h-6 w-6 "  />
-</button>
+
 
       </div>
 

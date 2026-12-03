@@ -25,13 +25,7 @@ export default function Footer() {
     );
   };
 
-  const Insta = () => {
-    window.open(
-      "https://www.instagram.com/abdul__.mannan?igsh=MTBtM3djaXl6enc0Mg==",
-      "_blank",
-      "noopener,noreferrer"
-    );
-  };
+  
 
   return (
     <div>
@@ -115,13 +109,7 @@ export default function Footer() {
               <img src="/email.png" alt="mail" className="h-6 w-6" />
             </button>
 
-            <button
-              onClick={Insta}
-              aria-label="Instagram"
-              className="flex items-center justify-center w-12 h-12 border-2 border-teal-300 rounded-full hover:bg-teal-300 transition-all duration-300"
-            >
-              <img src="/instagram.png" alt="instagram" className="h-6 w-6" />
-            </button>
+           
           </div>
         </div>
 
