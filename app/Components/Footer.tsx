@@ -47,7 +47,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="text-xs text-gray-300 hover:text-teal-300 transition-colors duration-300"
             >
-              Founder &amp; CEO @ AgenticEra Systems (agenticera.dev)
+              Founder &amp; Lead AI Engineer @ AgenticEra Systems (agenticera.dev)
             </a>
           </div>
 

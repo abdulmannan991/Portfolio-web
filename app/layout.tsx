@@ -15,7 +15,7 @@ import Navbar from "./Components/Navbar";
 export const metadata: Metadata = {
   title: "Mannan | Full-Stack Agentic AI Developer & Founder @ AgenticEra Systems",
   description:
-    "Portfolio of Abdul Mannan Fazlani (Mannan) — Full-Stack Agentic AI Developer in Karachi, Pakistan. Founder & CEO of AgenticEra Systems and Full-Stack / ERP Developer at Techintax, building AI agents, multi-agent automation, and ERP/POS systems.",
+    "Portfolio of Abdul Mannan Fazlani (Mannan) — Full-Stack Agentic AI Developer in Karachi, Pakistan. Founder & Lead AI Engineer at AgenticEra Systems and Full-Stack / ERP Developer at Techintax, building AI agents, multi-agent automation, and ERP/POS systems.",
   keywords: [
     "Abdul Mannan Fazlani",
     "Mannan",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mannan | Full-Stack Agentic AI Developer",
     description:
-      "Founder & CEO @ AgenticEra Systems · Full-Stack / ERP Developer @ Techintax · Building AI agents, automation, and ERP/POS systems.",
+      "Founder & Lead AI Engineer @ AgenticEra Systems · Full-Stack / ERP Developer @ Techintax · Building AI agents, automation, and ERP/POS systems.",
   },
 };
 

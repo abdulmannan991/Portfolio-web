@@ -38,7 +38,7 @@ export default function Home() {
       <div className="flex flex-col items-center p-8 w-full md:flex-row md:items-start mt-14">
         <div className="flex-1 md:mr-4">
           <p id="Home" className="text-sm md:text-base text-teal-300 md:mr-4 mb-2">
-            Karachi, Pakistan · Founder &amp; CEO @{" "}
+            Karachi, Pakistan · Founder &amp; Lead AI Engineer @{" "}
             <a
               href="https://agenticera.dev"
               target="_blank"

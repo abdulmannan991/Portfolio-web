@@ -11,15 +11,15 @@ interface ExperienceItem {
 
 const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
-    role: "Founder & CEO",
+    role: "Founder & Lead AI Engineer",
     company: "AgenticEra Systems",
     companyUrl: "https://agenticera.dev",
     location: "Karachi, Pakistan",
     // TODO: Replace with exact start date for AgenticEra Systems
     period: "TODO: Start Date – Present",
     bullets: [
-      "Leading an Agentic AI development agency delivering custom AI chatbots, multi-agent workflow automation, and business software for clients.",
-      "Working alongside team members Hassan (AI Engineer), Muhammad Owais (AI Automation Engineer), and Abdul Bari (Digital Marketer).",
+      "Architecting and shipping custom AI chatbots, multi-agent workflow automation, and full-stack business software for clients at an Agentic AI development studio.",
+      "Collaborating with team members Hassan (AI Engineer), Muhammad Owais (AI Automation Engineer), and Abdul Bari (Digital Marketer).",
     ],
   },
   {

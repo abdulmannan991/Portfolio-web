@@ -1,6 +1,6 @@
 # Abdul Mannan Fazlani — Portfolio
 
-Personal portfolio website of **Abdul Mannan Fazlani (Mannan)** — Full-Stack Agentic AI Developer, Founder & CEO at [AgenticEra Systems](https://agenticera.dev), and Full-Stack / ERP Developer at Techintax in Karachi, Pakistan.
+Personal portfolio website of **Abdul Mannan Fazlani (Mannan)** — Full-Stack Agentic AI Developer, Founder & Lead AI Engineer at [AgenticEra Systems](https://agenticera.dev), and Full-Stack / ERP Developer at Techintax in Karachi, Pakistan.
 
 ## Stack
 
